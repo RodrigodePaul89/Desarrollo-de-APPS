@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tutorial</title>
-    <link rel="stylesheet" href="css/estiloSsart.css">
+    <link rel="stylesheet" href="css/estilo.css">
 </head>
 
 <body>
@@ -36,24 +36,25 @@
     <section>
         <h2>Ejemplo practico</h2>
         <article>
-            <p>Con contenteditable se habilita edicion directa sobre un bloque HTML, recurso practico para demostraciones de interaccion y prototipos de escritura.</p>
+            <p>Con contenteditable se habilita edicion directa sobre un bloque HTML, recurso practico para
+                demostraciones de interaccion y prototipos de escritura.</p>
             <div id="tutorial_bloque_codigo">
-                < section id="tutorial_contenido_editable" contenteditable="true"><br>
-                    < h2>Escribe tu pedido:< /h2><br>
-                            < ul><br>
-                                < li>2 bolsas de patatas< /li><br>
-                                        < li>1 donut< /li><br>
-                                                < li>4 Kg. de boniatos< /li><br>
-                                                        < /ul><br>
-                                                            < /section>
+                &lt;section id="tutorial_contenido_editable" contenteditable="true"&gt;<br>
+                    &lt;h2&gt;Escribe tu pedido:&lt;/h2&gt;<br>
+                    &lt;ul&gt;<br>
+                        &lt;li&gt;3 balones de futbol&lt;/li&gt;<br>
+                        &lt;li&gt;1 guantes&lt;/li&gt;<br>
+                        &lt;li&gt;4 pares de guayos&lt;/li&gt;<br>
+                    &lt;/ul&gt;<br>
+                &lt;/section&gt;
             </div>
             <p>El resultado del codigo anterior (anadiendo algo de codigo CSS) es el siguiente:</p>
             <section id="tutorial_contenido_editable" contenteditable="true">
                 <h4>Escribe tu pedido:</h4>
                 <ul>
-                    <li>2 bolsas de patatas</li>
-                    <li>1 donut</li>
-                    <li>4 Kg. de boniatos</li>
+                    <li>3 balones de futbol</li>
+                    <li>1 guantes</li>
+                    <li>4 pares de guayos</li>
                 </ul>
             </section>
             <p>Haz clic en el cuadro superior y modifica, elimina, anade lineas de texto o modifica el titulo.
@@ -68,36 +69,28 @@
     </section>
     <section>
         <h2>Pregunta del millon</h2>
-        <p>Despues de editar el contenido de un < div>, puedes obtener los cambios realizados por el usuario utilizando
-                JavaScript o jQuery. Por ejemplo, al
-            modificar el texto y pulsar un boton, el navegador puede capturar ese contenido y mostrarlo en una
-                ventana
-                de alerta.</p>
+        <p>Despues de editar el contenido de un &lt;div&gt;, puedes obtener los cambios realizados por el usuario utilizando
+            JavaScript o jQuery. Por ejemplo, al modificar el texto y pulsar un boton, el navegador puede capturar ese contenido y mostrarlo en una
+            ventana de alerta.</p>
         <button onclick="alert(document.getElementById('tutorial_contenido_editable').innerText)">
             Leer el contenido
         </button>
         <p>El codigo de este boton es el siguiente, donde 'ejemplo' es el id del
-            < div> donde hemos escrito..
+            &lt;div&gt; donde hemos escrito..
         </p><br>
         <div id="tutorial_bloque_codigo">
-            < button onclick=" alert ( document.getElementById('tutorial_ejemplo_posicion').innerText )"><br>
+            &lt;button onclick="alert(document.getElementById('tutorial_ejemplo_posicion').innerText)"&gt;<br>
                 Leer el contenido
-                < /button>
+            &lt;/button&gt;
 
         </div>
     </section>
-<footer>
-        <div><br>&#169; Saul Stiven Garcia Olivar (2026)<br>
-            <img src="imagenes/email.png" align="center"> saulgarcia@unimayor.edu.co</a>
+    <footer>
+        <div><br>&#169; Juan David Vergara Constain (2026)<br>
+            <img src="imagenes/email.png" align="center"> jdvergara@unimayor.edu.co</a>
         </div>
-        Tutorial HTML5 + CSS / Desarrollo Software /Desarrollo de Aplicaciones Web</footer>
+        Tutorial HTML5 + CSS / Desarrollo Software /Desarrollo de Aplicaciones Web
+    </footer>
 </body>
 
 </html>
-
-
-
-
-
-
-

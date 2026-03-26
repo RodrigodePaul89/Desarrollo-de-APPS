@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tutorial</title>
-    <link rel="stylesheet" href="css/estiloSsart.css">
+    <title>Tutorial Sombras</title>
+    <link rel="stylesheet" href="css/estilo.css">
 </head>
 
 <body>
     <header>
         <h1>Tutorial HTML5 CSS Sombras</h1>
     </header>
+
     <nav>
         <ul>
             <li><a href="tutorialIndice.html">Inicio</a></li>
@@ -33,77 +34,97 @@
             <li><a href="tutorialAlmacenamiento.html">Storage</a></li>
         </ul>
     </nav>
-    <section>
-       
-    <section>
-    <h2>Sombras de &lt;div&gt; (cajas)</h2>
 
-    <h3>Ejemplo</h3>
-    <div id="tutorial_sombra_externa">
-        Con HTML5 podemos crear de una manera sencilla tanto sombras para zonas del HTML (&lt;div&gt;, &lt;article&gt;, &lt;footer&gt;, &lt;header&gt;...),
-            como para textos. Aunque cada uno de estos tipos de sombra tiene su propia etiqueta, la
-            sintaxis sigue la misma logica.
-    </div>
-    <br>
-    <h3>Sombras internas</h3>
-    <p><div id="tutorial_sombra_interna">
-        Para crear sombras internas unicamente tenemos que anadir el valor "inset" al final de la propiedad "box-shadow".
-    </div></p>
-    <br>
-    <p>
-    <ul>
-        <li>(6px), indica el numero de pixeles que se desviara la sombra horizontalmente.</li>
-        <li>(20px), especifica el numero de pixeles que se movera la sombra verticalmente.</li>
-        <li>(10px), es la suavidad que tendra la sombra (a menor valor mas duro sera el borde de la sombra).</li>
-    </p>
-    </section>
     <section>
-        <h2>creacion de 'halos' o 'resplandores'</h2>
+
+        <!-- SOMBRAS DE CAJAS -->
         <article>
-            <p>Las sombras en CSS pueden utilizarse para generar efectos de halo o resplandor alrededor de elementos, destacandolos visualmente. Este recurso es util para llamar la atencion sobre componentes importantes o crear estilos mas llamativos.</p>
+            <h2>Sombras de &lt;div&gt; (cajas)</h2>
+
+            <h3>Ejemplo</h3>
+            <div id="tutorial_sombra_externa">
+                Con HTML5 podemos crear fácilmente sombras para elementos como &lt;div&gt;, &lt;article&gt;, &lt;footer&gt;,
+                &lt;header&gt;, etc. También se pueden aplicar a textos. Aunque cada tipo de sombra tiene su propiedad,
+                la lógica es similar.
+            </div>
+
+            <br>
+
+            <h3>Sombras internas</h3>
+            <div id="tutorial_sombra_interna">
+                Para crear sombras internas solo se debe añadir el valor <b>inset</b> a la propiedad <b>box-shadow</b>.
+            </div>
+
+            <br>
+
+            <ul>
+                <li><b>6px:</b> desplazamiento horizontal de la sombra.</li>
+                <li><b>20px:</b> desplazamiento vertical de la sombra.</li>
+                <li><b>10px:</b> nivel de difuminado (blur).</li>
+            </ul>
+        </article>
+
+        <!-- HALOS -->
+        <article>
+            <h2>Creación de "halos" o resplandores</h2>
+            <p>
+                Las sombras en CSS también permiten crear efectos de resplandor alrededor de los elementos.
+            </p>
+
             <h3>Ejemplo</h3>
             <div id="tutorial_efecto_halo">
-                <p>section{
-                    box-shadow: 0px 0px 30px blue;
-                    }</p>
+                <p>
+                    section { <br>
+                    &nbsp;&nbsp;box-shadow: 0px 0px 30px blue; <br>
+                    }
+                </p>
             </div>
         </article>
-    </section>
-    <section>
-        <h2>Sombras en textos</h2>
+
+        <!-- SOMBRA TEXTO -->
         <article>
-            <p>En los textos, las sombras permiten mejorar la legibilidad y anadir un toque visual distintivo. Dependiendo de su configuracion, pueden hacer que el contenido resalte o darle un efecto mas suave y elegante.</p>
+            <h2>Sombras en textos</h2>
+            <p>
+                Las sombras en texto mejoran la legibilidad y aportan estilo visual.
+            </p>
+
             <h3>Ejemplo</h3>
             <p id="tutorial_sombra_texto">
-                Este es el texto que contiene el < div> con id="tutorial_apartado_texto"</p>
+                Este es un texto con sombra aplicada mediante CSS.
+            </p>
         </article>
-    </section>
-    <section>
-        <h2>multiples sombras en el mismo elemento</h2>
+
+        <!-- MULTIPLES SOMBRAS -->
         <article>
-            <p>CSS permite aplicar varias sombras a un solo elemento, combinandolas para lograr efectos mas complejos. Esto facilita la creacion de disenos mas elaborados y personalizados sin necesidad de recursos adicionales.</p>
+            <h2>Múltiples sombras en el mismo elemento</h2>
+            <p>
+                CSS permite aplicar varias sombras combinadas en un mismo elemento.
+            </p>
+
             <h3>Ejemplo</h3>
             <div id="tutorial_sombras_multiples">
-                <p>#tutorial_apartado_texto{
-                    box-shadow: 0px 0px 20px red inset, 0px 0px 25px blue;
+                <p>
+                    #tutorial_apartado_texto { <br>
+                    &nbsp;&nbsp;box-shadow: 0px 0px 20px red inset, 0px 0px 25px blue; <br>
                     }
+                </p>
             </div>
-            <p>La primera sombra (0px 0px 20px red inset) se posiciona directamente sobre el elemento, con un difuminado de 20 pixeles, color rojo y aplicada de forma interna. Por su parte, la segunda (0px 0px 25px blue) tambien se ubica sobre el elemento, con una extension de 25 pixeles y color azul; al no incluir la propiedad inset, se interpreta como una sombra externa.</p>
+
+            <p>
+                La primera sombra es interna (inset) y roja, mientras que la segunda es externa y azul.
+            </p>
         </article>
+
     </section>
-<footer>
-        <div><br>&#169; Saul Stiven Garcia Olivar (2026)<br>
-            <img src="imagenes/email.png" align="center"> saulgarcia@unimayor.edu.co</a>
+
+    <footer>
+        <div>
+            <br>&#169; Juan David Vergara Constain (2026)<br>
+            <img src="imagenes/email.png" alt="email"> jdvergara@unimayor.edu.co
         </div>
-        Tutorial HTML5 + CSS / Desarrollo Software /Desarrollo de Aplicaciones Web
+        Tutorial HTML5 + CSS / Desarrollo Software / Desarrollo de Aplicaciones Web
     </footer>
+
 </body>
 
 </html>
-
-
-
-
-
-
-

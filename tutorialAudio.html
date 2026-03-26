@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tutorial</title>
-    <link rel="stylesheet" href="css/estiloSsart.css">
+    <link rel="stylesheet" href="css/estilo.css">
 </head>
 
 <body>
@@ -42,7 +42,7 @@
                 <img src="formatos/mp3b.png" alt="Audio">
                 <div class="tutorial_caja_descriptiva">
                     <p>El formato MP3 (ficheros con extension .mp3) abarca a la mayoria de navegadores, excepto a
-                        FireFox. Aunque esta ampliamente arraigado, esta sujeto a patentes..</p>
+                        FireFox. Aunque esta ampliamente arraigado, esta sujeto a patentes.</p>
                 </div>
             </div>
             <div class="tutorial_contenedor_principal">
@@ -97,11 +97,11 @@
         </table>
 
         <p>
-            < audio> El codigo sencillo para un unico formato de audio seria asi:
+            &lt;audio&gt; El codigo sencillo para un unico formato de audio seria asi:
         </p><br>
         <div id="tutorial_bloque_codigo">
-            < audio src="audio.mp3">
-                < /audio>
+            &lt;audio src="audio.mp3"&gt;
+                &lt;/audio&gt;
         </div><br>
         <p>En el tag 'audio' es posible incorporar algunos atributos de control del audio, como son:</p>
         <ul>
@@ -113,8 +113,8 @@
 
         <p>Por lo tanto, si utilizasemos algunos atributos, el codigo anterior quedaria de la siguiente manera:</p><br>
         <div id="tutorial_bloque_codigo">
-            < audio src="audio.mp3" autoplay controls loop>
-                < /audio>
+            &lt;audio src="audio.mp3" autoplay controls loop&gt;
+                &lt;/audio&gt;
         </div><br>
     </section>
 
@@ -124,30 +124,23 @@
             a este codigo mas posibilidades y por lo tanto tenemos que tener el audio grabado al menos en formato mp3 y
             ogg. Por lo que el codigo completo quedaria asi:</p>
         <div id="tutorial_bloque_codigo">
-            < audio controls><br>
-                < source src="audio.mp3" type="audio/mpeg" /><br>
-                < source src="audio.ogg" type="audio/ogg" /><br>
-                < /audio>
+            &lt;audio controls&gt;<br>
+                &lt;source src="audio.mp3" type="audio/mpeg" /&gt;<br>
+                &lt;source src="audio.ogg" type="audio/ogg" /&gt;<br>
+                &lt;/audio&gt;
         </div><br>
         <p>En este ejemplo se han utilizado los atributos de 'autoplay' (para que escuches el audio cuando entres en
             esta pagina) y 'controls' (para mostrar la barra de controles).
         </p>
-        <audio controls preload="auto"> >
+        <audio controls preload="auto">
             <source src="formatos/scor.mp3" type="audio/mpeg" />
-            </audio>
+        </audio>
     </section>
 <footer>
-        <div><br>&#169; Saul Stiven Garcia Olivar (2026)<br>
-            <img src="imagenes/email.png" align="center"> saulgarcia@unimayor.edu.co</a>
+        <div><br>&#169; Juan David Vergara Constain (2026)<br>
+            <img src="imagenes/email.png" align="center"> jdvergara@unimayor.edu.co</a>
         </div>
         Tutorial HTML5 + CSS / Desarrollo Software /Desarrollo de Aplicaciones Web</footer>
 </body>
 
 </html>
-
-
-
-
-
-
-

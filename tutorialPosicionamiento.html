@@ -1,25 +1,27 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tutorial</title>
-    <link rel="stylesheet" href="css/estiloSsart.css">
+    <link rel="stylesheet" href="css/estilo.css">
 </head>
 
 <body>
+
     <header>
-        <h1>Tutorial HTML5 CSS Posicion</h1>
+        <h1>Tutorial HTML5 CSS Posición</h1>
     </header>
+
     <nav>
         <ul>
             <li><a href="tutorialIndice.html">Inicio</a></li>
             <li><a href="tutorialBordes.html">Bordes</a></li>
             <li><a href="tutorialSombras.html">Sombras</a></li>
-            <li><a href="tutorialImagenes.html">Imagenes</a></li>
-            <li><a href="tutorialPosicionamiento.html">Posicion</a></li>
-            <li><a href="tutorialTransformacion.html">Transformacion</a></li>
+            <li><a href="tutorialImagenes.html">Imágenes</a></li>
+            <li><a href="tutorialPosicionamiento.html">Posición</a></li>
+            <li><a href="tutorialTransformacion.html">Transformación</a></li>
             <li><a href="tutorialFormularios.html">Formularios</a></li>
             <li><a href="tutorialMarcoIntegrado.html">iframe</a></li>
             <li><a href="tutorialTransiciones.html">Transiciones</a></li>
@@ -27,92 +29,104 @@
             <li><a href="tutorialVideo.html">Video</a></li>
             <li><a href="tutorialAudio.html">Audio</a></li>
             <li><a href="tutorialTransparencias.html">Transparencias</a></li>
-            <li><a href="tutorialAnimacion.html">Animacion</a></li>
+            <li><a href="tutorialAnimacion.html">Animación</a></li>
             <li><a href="tutorialGraficosVectoriales.html">SVG</a></li>
             <li><a href="tutorialContenidoEditable.html">Contenido editable</a></li>
             <li><a href="tutorialAlmacenamiento.html">Storage</a></li>
         </ul>
     </nav>
+
     <section>
         <h2>Posicionamiento de las cajas</h2>
+
         <article>
-            <p>El posicionamiento define la ubicacion exacta de los elementos en la interfaz. Entender static, relative, absolute y fixed es clave para construir layouts consistentes.</p>
+            <p>
+                El posicionamiento define la ubicación de los elementos en la página. 
+                Comprender <b>relative</b>, <b>absolute</b> y <b>fixed</b> es clave para crear diseños web correctamente.
+            </p>
+
+            <!-- RELATIVE -->
             <div class="tutorial_contenedor_principal">
                 <div id="tutorial_titulo_referencia">Relative:</div>
                 <div class="tutorial_caja_descriptiva">
-                    <p>Este es el tipo de posicionamiento por defecto.
-                        Las cajas o < divs> se posicionan siempre en relacion al resto de < divs>. Si se mueven o
-                                semodifica
-                                el tamano de las cajas anteriores, las cajas que hayan debajo se moveran.
-                                Con este posicionamiento NO es posible colocar una caja encima de otra.
+                    <p>
+                        Es el tipo de posicionamiento por defecto.
+                        Los elementos se colocan en relación con los demás elementos del documento.
+                        Si cambian otros elementos, este también se ajusta automáticamente.
+                        No permite superponer elementos fácilmente.
                     </p>
                 </div>
             </div>
+
+            <!-- ABSOLUTE -->
             <div class="tutorial_contenedor_principal">
                 <div id="tutorial_titulo_referencia">Absolute:</div>
                 <div class="tutorial_caja_descriptiva">
-                    <p>Al indicar un posicionamiento absoluto es posible colocar una caja en una coordenada concreta sin
-                        importar el posicionamiento del resto de cajas.
-                        Es posible que una caja este encima de otra.
+                    <p>
+                        Permite posicionar un elemento en una ubicación exacta dentro de su contenedor.
+                        Puede superponerse sobre otros elementos.
                     </p>
                     <h3>Ejemplo</h3>
-                    <p>El muneco que se encuntra en una esquina de esta caja, se coloca por encima de otras cajas,
-                        pero que al mover el scroll de la pagina se mueve como el resto de elementos.</p>
+                    <p>
+                        La imagen se ubica en una esquina y se mueve con el contenido al hacer scroll.
+                    </p>
                 </div>
-                <img src="imagenes/body.png" alt="chincheta" width="50px" class="tutorial_posicion_absoluta">
-
+                <img src="imagenes/happyg.png" alt="Ejemplo posición absoluta" width="50" class="tutorial_posicion_absoluta">
             </div>
 
+            <!-- FIXED -->
             <div class="tutorial_contenedor_principal">
                 <div id="tutorial_titulo_referencia">Fixed:</div>
                 <div class="tutorial_caja_descriptiva">
-                    <p>Tiene las mismas caracteristicas que el posicionamiento absoluto, pero con la diferencia de
-                        que al mover el scroll del navegador la caja con posicionamiento fijo NO se movera del lugar
-                        donde ha sido ubicada.</p>
+                    <p>
+                        Similar a absolute, pero el elemento permanece fijo en la pantalla,
+                        incluso al hacer scroll.
+                    </p>
                     <h3>Ejemplo</h3>
-                    <p>Un ejemplo es la imagen ubicada en la parte superior derecha de la pantalla, que esta por encima
-                        del resto de elementos y se queda fija en la esquina superior derecha.
-                        Asi, aunque movamos la barra de scroll o hagamos mas pequena la ventana del navegador no se
-                        mueve de esa posicion.</p>
-                    <img src="imagenes/woot.png" alt="xd" width="70px" class="tutorial_posicion_fija">
+                    <p>
+                        Esta imagen permanece en la esquina superior derecha sin moverse.
+                    </p>
+                    <img src="imagenes/hmmm.png" alt="Ejemplo posición fija" width="70" class="tutorial_posicion_fija">
                 </div>
             </div>
+
             <br>
-            <p>Se utilizara unicamente una de los tres valores que siguen:</p>
-                <div id="tutorial_ejemplo_posicion">
-                    #nombre_del_div{
-                    <br>position:relative;
-                    <br>position:absolute;
-                    <br>position:fixed;
-                    }
-                </div>
-                <br>
-                <p>Al definir el posicionamiento como absolute o como fixed es necesario 
-                    indicar la posicion o coordenada exacta en la que se desea ubicar la caja (o < div >).</p>
-                <p>Para ello podemos utilizar los siguientes valores:</p>
-                <ul>
-                    <li><b>top: </b>Especifica la coordenada horizontal, empezando a contar desde el extremo izquierdo.</li>
-                    <li><b>bottom: </b>Especifica la coordenada horizontal, empezando a contar desde el extremo derecho..</li>
-                    <li><b>left: </b> Especifica la coordenada vertical, empezando a contar desde el extremo superior.</li>
-                    <li><b>right: </b>Especifica la coordenada vertical, empezando a contar desde el extremo inferior.
-</li>
-                </ul>
+
+            <p>Ejemplo de uso en CSS:</p>
+
+            <div id="tutorial_ejemplo_posicion">
+<pre>
+#mi_div {
+    position: relative;
+    /* position: absolute; */
+    /* position: fixed; */
+}
+</pre>
+            </div>
+
+            <p>
+                Cuando se usa <b>absolute</b> o <b>fixed</b>, se deben indicar las coordenadas:
+            </p>
+
+            <ul>
+                <li><b>top:</b> distancia desde la parte superior</li>
+                <li><b>bottom:</b> distancia desde la parte inferior</li>
+                <li><b>left:</b> distancia desde la izquierda</li>
+                <li><b>right:</b> distancia desde la derecha</li>
+            </ul>
+
         </article>
     </section>
-<footer>
-        <div><br>&#169; Saul Stiven Garcia Olivar (2026)<br>
-            <img src="imagenes/email.png" align="center"> saulgarcia@unimayor.edu.co</a>
+
+    <footer>
+        <div>
+            <br>© Juan David Vergara Constain (2026)<br>
+            <img src="imagenes/email.png" alt="email">
+            jdvergara@unimayor.edu.co
         </div>
-        Tutorial HTML5 + CSS / Desarrollo Software /Desarrollo de Aplicaciones Web
-        
+        <p>Tutorial HTML5 + CSS / Desarrollo Software / Desarrollo de Aplicaciones Web</p>
     </footer>
+
 </body>
 
 </html>
-
-
-
-
-
-
-

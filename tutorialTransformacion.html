@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tutorial</title>
-    <link rel="stylesheet" href="css/estiloSsart.css">
+    <title>Tutorial Transformación</title>
+    <link rel="stylesheet" href="css/estilo.css">
 </head>
 
 <body>
     <header>
-        <h1>Tutorial HTML5 CSS Transformacion</h1>
+        <h1>Tutorial HTML5 CSS Transformación</h1>
     </header>
+
     <nav>
         <ul>
             <li><a href="tutorialIndice.html">Inicio</a></li>
@@ -33,129 +34,148 @@
             <li><a href="tutorialAlmacenamiento.html">Storage</a></li>
         </ul>
     </nav>
+
     <section>
-        <h2>Transformacion</h2>
+
+        <!-- INTRO -->
         <article>
-            <p>Las transformaciones permiten modificar orientacion, escala o desplazamiento de un elemento sin alterar su marcado, aportando dinamismo controlado a la interfaz.</p>
+            <h2>Transformación</h2>
+            <p>
+                Las transformaciones permiten modificar orientación, escala o desplazamiento de un elemento
+                sin alterar su estructura HTML.
+            </p>
+
             <div class="tutorial_contenedor_principal">
                 <img src="imagenes/martillo.png" alt="transformacion" width="80px">
                 <div class="tutorial_caja_descriptiva">
-                        <p> A este < div> le vamos a aplicar todas las transformaciones de posicion, rotacion, escala y
-                            sesgo, partiendo
-                            de esta posicion, tamano, escala y apariencia original.
+                    <p>
+                        A este elemento se le aplicarán transformaciones como desplazamiento, rotación,
+                        escala y sesgo.
                     </p>
-                    <p>Es muy importante tener en cuenta que para que 'transform' funcione en todos los navegadores
-                        deberemos repetir las propiedades anteponiendo los prefijos de cada uno de los navegadores:<br>
-                        <b>-webkit-</b> (para Chrome y Safari)<br>
-                        <b>-moz-</b> (para Firefox).<br>
-                        <b>-o-</b> (para Opera)<br>
-                        <b>-ms-</b> (para versiones modernas de Internet Explorer).
+                    <p>
+                        Para compatibilidad con todos los navegadores se pueden usar prefijos:
+                        <br><b>-webkit-</b> (Chrome, Safari)
+                        <br><b>-moz-</b> (Firefox)
+                        <br><b>-o-</b> (Opera)
+                        <br><b>-ms-</b> (Internet Explorer)
                     </p>
                 </div>
             </div>
         </article>
+
+        <!-- TRANSLATE -->
         <article>
             <h2>Desplazamiento (translate)</h2>
-            <p>Las transformaciones permiten modificar orientacion, escala o desplazamiento de un elemento sin alterar su marcado, aportando dinamismo controlado a la interfaz.</p>
+
             <div id="tutorial_bloque_codigo">
-                <p>#tutorial_objeto_transformacion_base{<br>
-                    transform:translate(200px,5px);<br>
-                    }</p>
+                <p>
+                    #objeto { <br>
+                    transform: translate(200px, 5px); <br>
+                    }
+                </p>
             </div>
-            <div>
-                <img src="imagenes/martillo.png" alt="transformacion" width="80px" id="tutorial_objeto_transformacion_base">
-            </div>
-            <p>Tambien es posible utilizar porcentajes, si queremos colocar este martillo en la mitad horizontal de la
-                pantalla (osea 'centrar el martillo horizontalmente') podemos indicar un porcentaje (50%), en vez de
-                utilizar pixeles.</p>
+
+            <img src="imagenes/martillo.png" width="80px" id="tutorial_objeto_transformacion_base">
+
+            <p>
+                También se pueden usar porcentajes, por ejemplo:
+            </p>
+
             <div id="tutorial_bloque_codigo">
-                <p>#tutorial_objeto_transformacion_base{<br>
-                    transform:translate(50%,5px);<br>
-                    }</p>
+                <p>
+                    transform: translate(50%, 5px);
+                </p>
             </div>
-            <div>
-                <img src="imagenes/martillo.png" alt="transformacion" width="80px" id="tutorial_objeto_transformacion_porcentaje">
-            </div>
+
+            <img src="imagenes/martillo.png" width="80px" id="tutorial_objeto_transformacion_porcentaje">
         </article>
+
+        <!-- ROTATE -->
         <article>
-            <h2>Rotacion (rotate)</h2>
-            <p>Las transformaciones permiten modificar orientacion, escala o desplazamiento de un elemento sin alterar su marcado, aportando dinamismo controlado a la interfaz.</p>
-                <div id="tutorial_bloque_codigo">
-                    <p>#tutorial_objeto_transformacion_base{<br>
-                        transform:rotate(90deg);<br>
-                        }</p>
-                </div>
-                <div>
-                    <img src="imagenes/martillo.png" alt="transformacion" width="80px" id="tutorial_objeto_transformacion_rotacion">
-                </div>
+            <h2>Rotación (rotate)</h2>
+
+            <div id="tutorial_bloque_codigo">
+                <p>
+                    transform: rotate(90deg);
+                </p>
+            </div>
+
+            <img src="imagenes/martillo.png" width="80px" id="tutorial_objeto_transformacion_rotacion">
         </article>
+
+        <!-- SCALE -->
         <article>
             <h2>Escala (scale)</h2>
-            <p>Las transformaciones permiten modificar orientacion, escala o desplazamiento de un elemento sin alterar su marcado, aportando dinamismo controlado a la interfaz.</p>
+
             <div id="tutorial_bloque_codigo">
-                #tutorial_objeto_transformacion_base{<br>
-                transform:scale(2,1.75);<br>
-                }
-            </div><br><br>
-            <div>
-                <img src="imagenes/martillo.png" alt="transformacion" width="80px" id="tutorial_objeto_transformacion_escala">
-            </div><br>
-                <p>En este caso, el < div> del martillo aumenta de tamano no proporcionalmente. Aumenta el doble de anchura
-                    (2x100= 200%) y tan solo un 175% de altura (1.75x100= 175%).</p>
+                <p>
+                    transform: scale(2, 1.75);
+                </p>
+            </div>
+
+            <img src="imagenes/martillo.png" width="80px" id="tutorial_objeto_transformacion_escala">
+
+            <p>
+                En este caso el tamaño aumenta de forma no proporcional:
+                200% de ancho y 175% de alto.
+            </p>
         </article>
+
+        <!-- SKEW -->
         <article>
             <h2>Sesgo (skew)</h2>
-            <p>Las transformaciones permiten modificar orientacion, escala o desplazamiento de un elemento sin alterar su marcado, aportando dinamismo controlado a la interfaz.</p>
-            <div id="tutorial_bloque_codigo">
-                #tutorial_objeto_transformacion_base{<br>
-                transform:skew(10,25);<br>
-                }
 
-            </div>
-            <div>
-                <img src="imagenes/martillo.png" alt="transformacion" width="80px" id="tutorial_objeto_transformacion_sesgo">
-            </div>
-        </article>
-        <article>
-            <h2>Multiples transformaciones simultaneas</h2>
-            <p>Las transformaciones permiten modificar orientacion, escala o desplazamiento de un elemento sin alterar su marcado, aportando dinamismo controlado a la interfaz.</p>
             <div id="tutorial_bloque_codigo">
-                #tutorial_objeto_transformacion_base{<br>
-                transform:translate(200px, 0px) rotate(33deg) scale(0.5,0.5);<br>
-                }
+                <p>
+                    transform: skew(10deg, 25deg);
+                </p>
             </div>
-            <div>
-                <img src="imagenes/martillo.png" alt="transformacion" width="80px" id="tutorial_objeto_transformacion_compuesta">
-            </div>
-            <p>En este ejemplo, al < div > del martillo se le aplica un desplazamiento hacia la derecha de 200 pixeles, al mismo tiempo una
-                rotacion hacia la derecha de 33 grados y finalmente una reduccion de tamano proporcional del 50%.</p>
+
+            <img src="imagenes/martillo.png" width="80px" id="tutorial_objeto_transformacion_sesgo">
         </article>
+
+        <!-- MULTIPLE -->
         <article>
-            <h2>Compatibilidad con todos los navegadores</h2>
-            <p>Las transformaciones permiten modificar orientacion, escala o desplazamiento de un elemento sin alterar su marcado, aportando dinamismo controlado a la interfaz.</p>
-                <div id="tutorial_bloque_codigo">
-                    #tutorial_objeto_transformacion_base{<br>
-   transform:translate(200px, 0px) rotate(33deg) scale(0.5,0.5);<br>
-   -webkit-transform:translate(200px, 0px) rotate(33deg) scale(0.5,0.5);<br>
-   -moz-transform:translate(200px, 0px) rotate(33deg) scale(0.5,0.5);<br>
-   -o-transform:translate(200px, 0px) rotate(33deg) scale(0.5,0.5);<br>
-   -ms-transform:translate(200px, 0px) rotate(33deg) scale(0.5,0.5);<br>
-}
-                </div>
+            <h2>Múltiples transformaciones</h2>
+
+            <div id="tutorial_bloque_codigo">
+                <p>
+                    transform: translate(200px, 0px) rotate(33deg) scale(0.5);
+                </p>
+            </div>
+
+            <img src="imagenes/martillo.png" width="80px" id="tutorial_objeto_transformacion_compuesta">
+
+            <p>
+                Se aplica desplazamiento, rotación y reducción de tamaño al mismo tiempo.
+            </p>
         </article>
+
+        <!-- COMPATIBILIDAD -->
+        <article>
+            <h2>Compatibilidad</h2>
+
+            <div id="tutorial_bloque_codigo">
+                <p>
+                    transform: translate(200px, 0px) rotate(33deg) scale(0.5); <br>
+                    -webkit-transform: ...; <br>
+                    -moz-transform: ...; <br>
+                    -o-transform: ...; <br>
+                    -ms-transform: ...;
+                </p>
+            </div>
+        </article>
+
     </section>
-<footer>
-        <div><br>&#169; Saul Stiven Garcia Olivar (2026)<br>
-            <img src="imagenes/email.png" align="center"> saulgarcia@unimayor.edu.co</a>
+
+    <footer>
+        <div>
+            <br>&#169; Juan David Vergara Constain (2026)<br>
+            <img src="imagenes/email.png" alt="email"> jdvergara@unimayor.edu.co
         </div>
-        Tutorial HTML5 + CSS / Desarrollo Software /Desarrollo de Aplicaciones Web</footer>
+        Tutorial HTML5 + CSS / Desarrollo Software / Desarrollo de Aplicaciones Web
+    </footer>
+
 </body>
 
 </html>
-
-
-
-
-
-
-
